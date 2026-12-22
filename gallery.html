@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Visit Ethiopia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Visit <span>Ethiopia</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="plan-trip.html">Plan Trip</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Ethiopia Visual &amp; Cultural Gallery</h1>
+        <p>Click any thumbnail below to switch the main highlight and read its story.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-preview">
+          <img id="galleryMainImg" src="assets/images/simien-1.jpg" alt="Simien Mountains National Park">
+          <div class="gallery-caption">
+            <h2 id="galleryTitle">Simien Mountains National Park</h2>
+            <p id="galleryDesc" class="muted-caption">Towering basalt cliffs, misty valleys, and endemic Gelada baboons.</p>
+          </div>
+        </div>
+
+        <div class="gallery-thumbs">
+          <button type="button" class="thumb-btn active" data-img="assets/images/simien-1.jpg" data-title="Simien Mountains National Park" data-desc="Towering basalt cliffs, misty valleys, and endemic Gelada baboons.">
+            <img src="assets/images/simien-1.jpg" alt="Simien Mountains">
+          </button>
+          <button type="button" class="thumb-btn" data-img="assets/images/gonder-1.jpg" data-title="Fasil Ghebbi (Gondar)" data-desc="17th-century royal enclosure of stone castles built by Emperor Fasilides.">
+            <img src="assets/images/gonder-1.jpg" alt="Fasil Ghebbi Gondar">
+          </button>
+          <button type="button" class="thumb-btn" data-img="assets/images/blue-nile-1.jpg" data-title="Blue Nile Falls (Tis Abay)" data-desc="45-meter cascading waterfall near Lake Tana and Bahir Dar.">
+            <img src="assets/images/blue-nile-1.jpg" alt="Blue Nile Falls">
+          </button>
+          <button type="button" class="thumb-btn" data-img="assets/images/timket-1.jpg" data-title="Timket (Ethiopian Epiphany)" data-desc="January 19 celebration with white shamma robes and ceremonial umbrellas.">
+            <img src="assets/images/timket-1.jpg" alt="Timket Festival">
+          </button>
+          <button type="button" class="thumb-btn" data-img="assets/images/meskel-1.jpg" data-title="Meskel (Demera Bonfire)" data-desc="September 27 celebration with wooden bonfires and yellow Meskel daisies.">
+            <img src="assets/images/meskel-1.jpg" alt="Meskel Festival">
+          </button>
+          <button type="button" class="thumb-btn" data-img="assets/images/coffee-1.jpg" data-title="Ethiopian Coffee Ceremony" data-desc="Traditional roasting and brewing in a clay jebena pot.">
+            <img src="assets/images/coffee-1.jpg" alt="Coffee Ceremony">
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; 2026 Visit Ethiopia — Land of Origins | DBU Information Systems Project</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

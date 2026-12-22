@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Visit Ethiopia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Visit <span>Ethiopia</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="plan-trip.html">Plan Trip</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Tour Inquiry &amp; Contact</h1>
+        <p>Request a customized Ethiopian itinerary or connect with a local guide.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="panel">
+          <h2>Send a Travel Inquiry</h2>
+          <form id="contactForm" novalidate class="mt-form">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="e.g., Abebe Kebede">
+              <div class="error-msg" id="nameError"></div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="e.g., abebe@example.com">
+              <div class="error-msg" id="emailError"></div>
+            </div>
+            <div class="form-group">
+              <label for="destinationSelect">Preferred Destination</label>
+              <select id="destinationSelect">
+                <option value="">-- Choose a destination --</option>
+                <option value="Lalibela Rock-Hewn Churches">Lalibela Rock-Hewn Churches</option>
+                <option value="Simien Mountains National Park">Simien Mountains National Park</option>
+                <option value="Fasil Ghebbi (Gondar)">Fasil Ghebbi (Gondar)</option>
+                <option value="Timket / Meskel Festival Tour">Timket / Meskel Festival Tour</option>
+                <option value="Blue Nile Falls (Tis Abay)">Blue Nile Falls (Tis Abay)</option>
+              </select>
+              <div class="error-msg" id="destError"></div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message / Trip Notes</label>
+              <textarea id="message" rows="4" placeholder="Travel dates, group size, and interests..."></textarea>
+              <div class="error-msg" id="msgError"></div>
+            </div>
+            <button type="submit" class="btn btn-primary w-full">Submit Inquiry</button>
+          </form>
+          <div id="formSuccess" class="success-banner hidden" role="status"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Ethiopia Travel Desk</h2>
+          <ul class="info-list">
+            <li><strong>Gateway Hub:</strong> Addis Ababa Bole International Airport (ADD)</li>
+            <li><strong>Time Zone:</strong> East Africa Time (UTC +3)</li>
+            <li><strong>Currency:</strong> Ethiopian Birr (ETB)</li>
+            <li><strong>Peak Dry Season:</strong> October – March</li>
+            <li><strong>Email:</strong> info@visitethiopia.example</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; 2026 Visit Ethiopia — Land of Origins | DBU Information Systems Project</p></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
